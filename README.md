@@ -46,3 +46,5 @@ Yields, costs and the productivity rate are all set in `config.lua` inside the m
 ## Credits
 
 Space Exploration is by Earendel. This mod depends on it and contains none of its code or artwork.
+
+Released under the MIT licence; see `LICENSE`.
